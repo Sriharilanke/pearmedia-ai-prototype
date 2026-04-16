@@ -1,0 +1,14 @@
+.DS_Store
+*.log
+
+# env
+.env
+.env.local
+
+# deps
+node_modules
+
+# build
+dist
+build
+
